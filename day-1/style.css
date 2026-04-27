@@ -1,0 +1,85 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: "saira stencil",sans-serif;
+    color: gray;
+    ;
+}
+nav {
+    height:9vh;
+    width:100%;
+    background-color:black;
+    display:flex;
+    
+}
+.logo {
+    height:9vh;
+    width:25%;
+    background-color:rgb(7, 7, 7);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.logo img {
+    height:30px;
+    width:150px;
+}
+.list {
+    height:9vh;
+    width:50%;
+    background-color:black(167, 166, 166);
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    color:white;   /* middle section words in black */
+}
+.btn {
+    height:9vh;
+    width:25%;
+    background-color:rgb(8, 8, 8);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;   /* end block words in white */
+}
+.btn button {
+    background-color:orange;
+    color:white;
+    border:none;
+    border-radius:10px;
+    padding:10px;
+}
+a {
+    text-decoration:none;   /* removes underline */
+    color:inherit;          /* inherits color from parent (.list or .btn) */
+}
+
+
+.sliders{
+    height: 50vh ;
+    width: 100%;
+    /* background-color: black; */
+    background-image: url(./day-2/image.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+.slider-box1{
+    height:100%;
+    width: 50%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.slider-content{
+    height: 100%;
+    width:75%;
+    background-color: rgb(211, 197, 153);
+    display: flex;
+    justify-content: space-around;
+    align-items: start;
+
+}
